@@ -1,0 +1,185 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Balaji Vijayakumar — Compute-in-Memory & Processing-in-Memory IC Design</title>
+<meta name="description" content="Balaji Vijayakumar — integrated-circuit designer working on SRAM compute-in-memory and processing-in-memory hardware for energy-efficient AI. Digital processing-in-memory design with PIMIC; Ph.D., IIT Madras.">
+<style>
+  :root{
+    --ink:#16202b; --muted:#5b6672; --line:#e3e7ec; --accent:#1f4e79; --accent-soft:#eaf1f8; --bg:#fbfbf9;
+  }
+  *{box-sizing:border-box}
+  html{scroll-behavior:smooth}
+  body{margin:0;background:var(--bg);color:var(--ink);font:17px/1.6 Georgia,"Times New Roman",serif}
+  a{color:var(--accent);text-decoration:none;border-bottom:1px solid rgba(31,78,121,.25)}
+  a:hover{border-bottom-color:var(--accent)}
+  .sans{font-family:-apple-system,BlinkMacSystemFont,"Segoe UI",Roboto,Helvetica,Arial,sans-serif}
+  header.top{position:sticky;top:0;z-index:5;background:rgba(251,251,249,.92);backdrop-filter:blur(6px);border-bottom:1px solid var(--line)}
+  header.top nav{max-width:920px;margin:0 auto;padding:.7rem 1.25rem;display:flex;gap:1.1rem;flex-wrap:wrap;font-size:.86rem;letter-spacing:.02em}
+  header.top nav a{border:0;color:var(--muted)}
+  header.top nav a:hover{color:var(--accent)}
+  header.top nav .name{color:var(--ink);font-weight:600;margin-right:auto}
+  main{max-width:920px;margin:0 auto;padding:0 1.25rem 4rem}
+  .hero{display:grid;grid-template-columns:1fr 180px;gap:2.2rem;align-items:center;padding:3.2rem 0 2.4rem;border-bottom:1px solid var(--line)}
+  .hero h1{font-size:2.4rem;line-height:1.15;margin:0 0 .4rem;font-weight:600;letter-spacing:-.01em}
+  .hero .role{font-size:1rem;color:var(--muted);margin:0 0 1.1rem}
+  .hero p.lede{margin:0 0 1.2rem;font-size:1.06rem}
+  .hero img{width:180px;height:180px;border-radius:50%;object-fit:cover;border:4px solid #fff;box-shadow:0 2px 14px rgba(22,32,43,.12)}
+  .links{display:flex;flex-wrap:wrap;gap:.55rem}
+  .links a{border:1px solid var(--line);background:#fff;border-radius:999px;padding:.32rem .85rem;font-size:.85rem;color:var(--ink)}
+  .links a:hover{border-color:var(--accent);color:var(--accent)}
+  section{padding:2.4rem 0 .4rem}
+  section h2{font-size:.8rem;text-transform:uppercase;letter-spacing:.14em;color:var(--accent);margin:0 0 1.2rem;font-weight:700}
+  .stats{display:grid;grid-template-columns:repeat(4,1fr);gap:.8rem;margin-top:1.6rem}
+  .stat{background:#fff;border:1px solid var(--line);border-radius:10px;padding:.85rem 1rem}
+  .stat b{display:block;font-size:1.5rem;font-family:Georgia,serif;color:var(--accent);line-height:1.2}
+  .stat span{font-size:.8rem;color:var(--muted)}
+  .interests{display:flex;flex-wrap:wrap;gap:.5rem}
+  .interests span{background:var(--accent-soft);color:var(--accent);border-radius:6px;padding:.28rem .7rem;font-size:.84rem}
+  .item{display:grid;grid-template-columns:150px 1fr;gap:1.2rem;padding:.9rem 0;border-top:1px solid var(--line)}
+  .item:first-of-type{border-top:0}
+  .item .when{font-size:.84rem;color:var(--muted);padding-top:.15rem}
+  .item h3{margin:0 0 .2rem;font-size:1.05rem;font-weight:600}
+  .item .where{color:var(--muted);font-size:.95rem;margin:0 0 .35rem}
+  .item ul{margin:.3rem 0 0;padding-left:1.1rem}
+  .item li{margin:.15rem 0}
+  ol.pubs{list-style:none;padding:0;margin:0;counter-reset:p}
+  ol.pubs li{padding:.85rem 0 .85rem 2.6rem;border-top:1px solid var(--line);position:relative}
+  ol.pubs li:first-child{border-top:0}
+  ol.pubs li .tag{position:absolute;left:0;top:.95rem;font-size:.72rem;font-weight:700;color:var(--accent);background:var(--accent-soft);border-radius:4px;padding:.05rem .35rem}
+  .ptitle{font-weight:600;display:block}
+  .pmeta{color:var(--muted);font-size:.93rem}
+  .me{font-weight:700;color:var(--ink)}
+  .highlight{background:#fff;border:1px solid var(--line);border-left:3px solid var(--accent);border-radius:8px;padding:1rem 1.2rem;margin:.4rem 0 1rem}
+  .highlight p{margin:.2rem 0}
+  footer{max-width:920px;margin:0 auto;padding:2rem 1.25rem 3rem;color:var(--muted);font-size:.82rem;border-top:1px solid var(--line)}
+  @media (max-width:700px){
+    body{font-size:16px}
+    .hero{grid-template-columns:1fr;gap:1.2rem;padding-top:2rem}
+    .hero img{order:-1;width:120px;height:120px}
+    .hero h1{font-size:1.9rem}
+    .stats{grid-template-columns:repeat(2,1fr)}
+    .item{grid-template-columns:1fr;gap:.2rem}
+    header.top nav .name{width:100%}
+  }
+</style>
+</head>
+<body>
+<header class="top"><nav class="sans">
+  <a class="name" href="#">Balaji Vijayakumar</a>
+  <a href="#research">Research</a>
+  <a href="#experience">Experience</a>
+  <a href="#publications">Publications</a>
+  <a href="#patents">Patents</a>
+  <a href="#contact">Contact</a>
+</nav></header>
+
+<main>
+  <div class="hero">
+    <div>
+      <h1>Balaji Vijayakumar</h1>
+      <p class="role sans">Ph.D., IIT Madras &nbsp;·&nbsp; Independent contractor, PIMIC</p>
+      <p class="lede">I design integrated circuits that compute inside memory. My work on SRAM-based compute-in-memory (CIM) and digital processing-in-memory (PIM) aims to cut the energy that AI hardware spends moving data between memory and processors — from new analog circuits to measured silicon.</p>
+      <div class="links sans">
+        <a href="https://scholar.google.com/citations?user=VR92mIIAAAAJ&amp;hl=en">Google Scholar</a>
+        <a href="https://www.linkedin.com/in/balaji-vijayakumar-/">LinkedIn</a>
+        <a href="mailto:svbbalaji@gmail.com">Email</a>
+        <a href="cv.pdf">CV (PDF)</a>
+      </div>
+    </div>
+    <img src="photo.jpg" alt="Photo of Balaji Vijayakumar">
+  </div>
+
+  <div class="stats sans">
+    <div class="stat"><b>2</b><span>test chips in TSMC 28 nm</span></div>
+    <div class="stat"><b>4</b><span>IEEE journal &amp; conference papers</span></div>
+    <div class="stat"><b>2</b><span>U.S. patent applications</span></div>
+    <div class="stat"><b>2–10 bit</b><span>MAC precision from one 7-bit ADC</span></div>
+  </div>
+
+  <section id="research">
+    <h2 class="sans">Research</h2>
+    <div class="interests sans" style="margin-bottom:1.2rem">
+      <span>Compute-in-memory</span><span>Processing-in-memory</span><span>SRAM design</span><span>Analog &amp; mixed-signal IC design</span><span>Energy-efficient AI hardware</span>
+    </div>
+    <div class="highlight">
+      <p><strong>Precision-scalable analog compute-in-memory.</strong> Pitch-matching limits the ADC next to each memory column to about 7–8 bits, while AI workloads need up to 10-bit precision. During my Ph.D. I developed a subtract-mirror-amplify residue amplifier with in-SRAM current-mirror calibration and input-conditioned quantization, which together extend a single on-chip 7-bit ADC to 2–10-bit MAC precision. A 424 Kb SRAM CIM macro in TSMC 28 nm reached 196.6–102 TOPS/W/b across 2–10 bits of output precision with under 1% accuracy loss on MNIST, CIFAR-10/100 and ImageNet.</p>
+    </div>
+    <div class="highlight">
+      <p><strong>Digital processing-in-memory.</strong> With PIMIC I work on digital processing-in-memory circuits; two published U.S. patent applications are listed below.</p>
+    </div>
+  </section>
+
+  <section id="experience">
+    <h2 class="sans">Experience</h2>
+    <div class="item">
+      <div class="when sans">2024 – present</div>
+      <div>
+        <h3>Digital Processing-in-Memory Design (independent contractor)</h3>
+        <p class="where">PIMIC (AI semiconductor company, Cupertino, CA) · Bengaluru, India</p>
+        <ul>
+          <li>Circuit design for digital processing-in-memory.</li>
+          <li>Inventor on two published U.S. patent applications on digital PIM macros.</li>
+        </ul>
+      </div>
+    </div>
+    <div class="item">
+      <div class="when sans">2019 – 2025</div>
+      <div>
+        <h3>Ph.D. and M.S. (Dual Degree), Electrical Engineering</h3>
+        <p class="where">Indian Institute of Technology Madras · Advisor: Dr. Janakiraman Viraraghavan</p>
+        <ul>
+          <li>2023 TSMC 28 nm in-SRAM compute chip (424 Kb macro): custom circuits, layout and silicon testing; first author of the resulting IEEE SSCL and IEEE Design &amp; Test papers.</li>
+          <li>2020 TSMC 28 nm in-SRAM compute chip: pitch-matched word-line DACs (IEEE ISCAS 2021).</li>
+          <li>Teaching Assistant Recognition Award, Department of Electrical Engineering, IIT Madras (2023).</li>
+        </ul>
+      </div>
+    </div>
+  </section>
+
+  <section id="publications">
+    <h2 class="sans">Publications</h2>
+    <ol class="pubs">
+      <li><span class="tag sans">J3</span>
+        <span class="ptitle">Subtract-Mirror-Amplify Circuitry for Precision-Scalable Analog Compute-In-Memory</span>
+        <span class="pmeta"><span class="me">B. Vijayakumar</span>, A. Balagopal, V. Bharadwaj, J. Viraraghavan · <em>IEEE Design &amp; Test</em> (invited paper, ICEdge 2025 special issue), 2026 · <a href="https://doi.org/10.1109/MDAT.2026.3742211">DOI</a> · <a href="papers/Vijayakumar_DesignTest2026_accepted_manuscript.pdf">PDF (accepted version)</a></span></li>
+      <li><span class="tag sans">J2</span>
+        <span class="ptitle">A 2-to-10-b Output Precision Reconfigurable Compute-In-Memory Macro Leveraging Input Conditioning Using Residue Amplification</span>
+        <span class="pmeta"><span class="me">B. Vijayakumar</span>, A. B. Sundar, J. Viraraghavan, V. Bharadwaj · <em>IEEE Solid-State Circuits Letters</em>, vol. 7, pp. 219–222, 2024 · <a href="https://doi.org/10.1109/LSSC.2024.3415476">DOI</a> · <a href="https://ieeexplore.ieee.org/document/10559382">IEEE Xplore</a> · <a href="papers/Vijayakumar_SSCL2024_accepted_manuscript.pdf">PDF (accepted version)</a></span></li>
+      <li><span class="tag sans">J1</span>
+        <span class="ptitle">Input-Conditioned Quantisation for ENOB Improvement in CIM ADC Columns Targeting Large-Length Partial Sums</span>
+        <span class="pmeta">A. B. Sundar, J. Viraraghavan, <span class="me">B. Vijayakumar</span> · <em>IEEE Transactions on Circuits and Systems II</em>, vol. 71, no. 6, pp. 2971–2975, 2024 · <a href="https://doi.org/10.1109/TCSII.2024.3357064">DOI</a></span></li>
+      <li><span class="tag sans">C1</span>
+        <span class="ptitle">An Area-Efficient Word-Line Pitch-Aligned 8T SRAM Compatible Digital-to-Analog Converter</span>
+        <span class="pmeta"><span class="me">B. Vijayakumar</span>, J. Viraraghavan · <em>IEEE International Symposium on Circuits and Systems (ISCAS)</em>, 2021 · <a href="https://doi.org/10.1109/ISCAS51556.2021.9401131">DOI</a></span></li>
+    </ol>
+    <p class="pmeta sans" style="margin-top:.8rem">PDFs are the authors' accepted manuscripts, posted under the IEEE author posting policy. © IEEE. Personal use of this material is permitted; the definitive versions are on IEEE Xplore (see DOI links).</p>
+  </section>
+
+  <section id="patents">
+    <h2 class="sans">Patent applications</h2>
+    <ol class="pubs">
+      <li><span class="tag sans">P2</span>
+        <span class="ptitle">High Parallelism DPIM</span>
+        <span class="pmeta"><span class="me">B. Vijayakumar</span>, J. Yu, K. Subramanian · U.S. Patent Application Pub. No. 2026/0300217 (pending), 2026</span></li>
+      <li><span class="tag sans">P1</span>
+        <span class="ptitle">DPIM Self-Timed Local Read and Dynamic Storage</span>
+        <span class="pmeta">A. Pakala, <span class="me">B. Vijayakumar</span>, J. Yu, Y.-J. Chao, K. Subramanian · U.S. Patent Application Pub. No. 2026/0134910 (pending), 2026</span></li>
+    </ol>
+  </section>
+
+  <section id="service">
+    <h2 class="sans">Service</h2>
+    <div class="item"><div class="when sans">2025</div><div><h3>Tutorial co-presenter, IEEE ICEdge 2025</h3><p class="where">&ldquo;From Concept to Silicon: Chip Design and Testing in Academia,&rdquo; Indian Institute of Science, Bangalore, December 2025</p></div></div>
+    <div class="item"><div class="when sans">2026</div><div><h3>Reviewer, IEEE ISCAS 2027</h3><p class="where">2027 IEEE International Symposium on Circuits and Systems, Bordeaux, France</p></div></div>
+  </section>
+
+  <section id="contact">
+    <h2 class="sans">Contact</h2>
+    <p>Email <a href="mailto:svbbalaji@gmail.com">svbbalaji@gmail.com</a> · <a href="https://www.linkedin.com/in/balaji-vijayakumar-/">LinkedIn</a> · <a href="https://scholar.google.com/citations?user=VR92mIIAAAAJ&amp;hl=en">Google Scholar</a></p>
+  </section>
+</main>
+<footer class="sans">© 2026 Balaji Vijayakumar · Last updated November 2026</footer>
+</body>
+</html>
